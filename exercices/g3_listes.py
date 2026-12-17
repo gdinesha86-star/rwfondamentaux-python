@@ -59,4 +59,38 @@ else :
     mediane = (milieu2+milieu)/2
 print(f"La médiane de la liste {quantiteTrie} est {mediane}")
 
-# ******
+print("appli 3.6")
+arrivage_lundi = ["Pommes", "Carottes"] 
+arrivage_mardi = ["Miel de montagne", "Pommes"]
+arrivages = arrivage_lundi+arrivage_mardi
+print(" , ".join(arrivages))
+print(f"Pomme est affiché {arrivages.count("Pommes")} fois car il est présent dans les deux listes initiales.")
+
+print("appli 3.7")
+magasin = ("Issoire", "63500", 2019)
+ville, cp, annee =magasin
+print (f"Ville : {ville} code postal {cp} annee {annee}")
+# magasin[2]=2003
+#TypeError: 'tuple' object does not support item assignment
+scores_satisfaction = (4, 5, 3, 4, 5, 4, 2)
+print(f"la note 4 apparait {scores_satisfaction.count(4)} fois")
+print(f"le premier 5 apparait a la position {scores_satisfaction.index(5)}")
+print(f"la moyenne est de {round((sum(scores_satisfaction) / len(scores_satisfaction)),2)}")
+
+print("Activité de fin")
+semaine_1 = (62.5, 48.0, 71.2, 55.9, 80.3, 59.6)
+semaine_2 = (58.4, 52.1, 69.8, 61.0, 91.7, 64.2)
+jours = ("lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi")
+total1=sum(semaine_1)
+total2=sum(semaine_2)
+print(f"{(total2 - total1) / total1:.1%}")
+print(f"Le meilleur jour de la semaine 2 est le {semaine_2.index(max(semaine_2))+1}eme jours qui est un {jours[semaine_2.index(max(semaine_2))]} et qui a pour valeur {max(semaine_2)}")
+analyse=list(semaine_2)
+analyse[jours.index("jeudi")]=66.0
+analyse.append(35.5)
+print(analyse)
+analyse.pop(analyse.index(min(analyse)))
+print(f"Moyenne de analyse : {sum(analyse)/len(analyse)}")
+analyse.sort(reverse=True)
+print(analyse[:3])
+print('-'.join(jours))
