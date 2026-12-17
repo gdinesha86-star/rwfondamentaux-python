@@ -72,3 +72,5 @@ Date = "Checked:    01/02/2026     "
 Date_format = Date.replace("/","-").strip()
 print(Date_format)
 print(f"{Date} devient {Date_format}")
+
+#Testing and reworking
