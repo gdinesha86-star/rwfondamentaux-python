@@ -58,3 +58,5 @@ else :
     milieu2 = quantiteTrie[(longueurQte//2)-1]
     mediane = (milieu2+milieu)/2
 print(f"La médiane de la liste {quantiteTrie} est {mediane}")
+
+# ******
