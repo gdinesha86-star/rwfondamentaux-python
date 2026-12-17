@@ -1,0 +1,30 @@
+#Guide 3 - Listes et tuples : ranger des séries de valeurs
+
+magasins = ["Clermont", "Riom", "Issoire"]
+ca_journalier = [62.5, 48.0, 71.2, 55.9, 80.3, 59.6]
+vide = []
+print(magasins)
+print(ca_journalier)
+print(type(magasins))
+print(len(vide))
+
+ca_journalier = [62.5, 48.0, 71.2, 55.9, 80.3, 59.6]
+print(ca_journalier[0])
+print(ca_journalier[-1])
+print(ca_journalier[1:4])
+print(ca_journalier[:3])
+print(ca_journalier[-2:])
+
+
+Jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"]
+ca_journalier = [10.1, 15.2, 20.3, 34.4, 45.5, 59.6]
+print(Jours[5],ca_journalier[5])
+
+panier = ["Pommes", "Carottes", "Miel de montagne"]
+panier.append("Jus de pomme")
+panier.insert(1, "Yaourt nature")
+panier[0] = "Pommes bio"
+panier.remove("Carottes")
+dernier = panier.pop()
+print(panier)
+print(f"Retiré : {dernier}")
