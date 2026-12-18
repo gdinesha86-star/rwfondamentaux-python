@@ -61,3 +61,8 @@ print(sorted(clermont ^ issoire))
 
 clients_janvier = {"C05", "C07", "C12", "C33", "C41"}
 clients_fevrier = {"C07", "C12", "C50", "C61"}
+
+stock_riom = {"Pommes": 30, "Yaourt nature": 48, "Jus de pomme": 24, "Eau gazeuse": 60}
+prix = {"Pommes": 3.20, "Yaourt nature": 1.50, "Jus de pomme": 3.50, "Eau gazeuse": 0.90, "Miel de montagne": 9.90}
+produits_vendus_riom = ["Yaourt nature", "Jus de pomme", "Pommes", "Eau gazeuse", "Yaourt nature",
+                        "Pommes", "Jus de pomme", "Yaourt nature", "Eau gazeuse", "Pommes"]
