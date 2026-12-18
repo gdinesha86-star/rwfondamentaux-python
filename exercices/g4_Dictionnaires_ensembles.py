@@ -62,7 +62,21 @@ print(sorted(clermont ^ issoire))
 clients_janvier = {"C05", "C07", "C12", "C33", "C41"}
 clients_fevrier = {"C07", "C12", "C50", "C61"}
 
+#"Appli de fin d'activité"
+
 stock_riom = {"Pommes": 30, "Yaourt nature": 48, "Jus de pomme": 24, "Eau gazeuse": 60}
 prix = {"Pommes": 3.20, "Yaourt nature": 1.50, "Jus de pomme": 3.50, "Eau gazeuse": 0.90, "Miel de montagne": 9.90}
 produits_vendus_riom = ["Yaourt nature", "Jus de pomme", "Pommes", "Eau gazeuse", "Yaourt nature",
                         "Pommes", "Jus de pomme", "Yaourt nature", "Eau gazeuse", "Pommes"]
+stock_riom["Miel de montagne"] = 10
+stock_riom["Yaourt nature"] = stock_riom["Yaourt nature"]-5
+stock_riom["Jus de pomme"] = stock_riom["Jus de pomme"]-8
+print(f"Valeur du stock de pommes : {stock_riom.get("Pommes",0)*prix.get("Pommes")}")
+print(f"Valeur du stock de Miel de montagnes : {stock_riom.get("Miel de montagne", 0)*prix.get("Miel de montagne")}")
+print(f"nombre de ventes : {len(produits_vendus_riom)}, produit different vendus : {len(set(produits_vendus_riom))}")
+print(sorted(set(prix.keys()) - set(produits_vendus_riom))) #Jamais vendu a riom
+print(sorted(set(prix.keys()) & set(produits_vendus_riom))) #En stock ET vendu
+stock_final = {p: q - produits_vendus_riom.count(p) for p, q in stock_riom.items()}
+print("Stock final :", stock_final)
+print("Le plus stocké :", max(stock_final, key=stock_final.get))
+
